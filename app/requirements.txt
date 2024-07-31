@@ -1,0 +1,10 @@
+cython
+-f https://dl.fbaipublicfiles.com/detectron2/wheels/cpu/torch1.10/index.html
+detectron2
+opencv-python-headless
+requests
+-f https://download.pytorch.org/whl/torch_stable.html
+torch==1.10.2+cpu
+torchvision==0.11.3+cpu
+torchaudio==0.10.2+cpu
+pillow==9.5.0
