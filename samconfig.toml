@@ -9,3 +9,7 @@ region = "us-east-1"
 confirm_changeset = true
 capabilities = "CAPABILITY_IAM"
 image_repositories = ["InferenceFunction=302031964662.dkr.ecr.us-east-1.amazonaws.com/liftgeniusffe58945/inferencefunction7c73919drepo"]
+resolve_s3 = true
+
+[default.global.parameters]
+region = "us-east-1"

@@ -1,12 +1,9 @@
-import os
 import json
 import cv2
 import requests
-from botocore.exceptions import ClientError
 import numpy as np
 from detectron2.config import get_cfg
 from detectron2.engine import DefaultPredictor
-from pathlib import Path
 
 config = "model/model_config.yml"
 model = "model/model.pth"
